@@ -1,0 +1,26 @@
+# Python and local configuration
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+
+# PyInstaller and diagnostics
+/build/
+/dist/
+*.exe
+*.zip
+*.log
+/selftest_result.txt
+
+# Generated maps, prop recipes (contain local paths), and personal artwork
+/library/
+*.npz
+*.wul
+!/blank.wul
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+!/docs/images/**
