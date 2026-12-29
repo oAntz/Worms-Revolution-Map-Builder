@@ -2,7 +2,9 @@
 
 **Turn a sketch, photo, or transparent PNG into terrain for Worms Revolution.** Generate a single map in Studio, or combine islands, tunnels, and scenery in Builder. Both apps write native `.wul` files for the game's custom map list.
 
-**Windows** · **Python 3.12** · **7 generators** · **4 terrain layers** · [MIT license](LICENSE)
+[![Download for Windows x64](https://img.shields.io/badge/Download_for_Windows_x64-v1.0.0-238636?style=for-the-badge)](https://github.com/oAntz/Worms-Revolution-Map-Builder/releases/download/v1.0.0/Worms-Revolution-Map-Builder-Windows-x64.zip)
+
+**121 MB ZIP · No Python required** · [Release notes and checksum](https://github.com/oAntz/Worms-Revolution-Map-Builder/releases/tag/v1.0.0) · **7 generators** · **4 terrain layers** · [MIT license](LICENSE)
 
 [Install](#install) · [Make your first map](#make-your-first-map) · [Map gallery](#map-gallery) · [Choose a style](#choose-a-style) · [Build a scene](#build-a-scene) · [Troubleshooting](#troubleshooting) · [Development](#development)
 
@@ -19,7 +21,17 @@ A **prop** is a piece of map geometry you can place more than once. A single dra
 
 ## Install
 
-Install [Python 3.12 for Windows](https://www.python.org/downloads/windows/) with Tcl/Tk and the Python launcher. You can generate and preview maps without the game. To play them, use the Steam version of **Worms Revolution**.
+### Windows x64
+
+1. [Download the Windows ZIP](https://github.com/oAntz/Worms-Revolution-Map-Builder/releases/download/v1.0.0/Worms-Revolution-Map-Builder-Windows-x64.zip). The **Code → Download ZIP** option contains source files, not the apps.
+2. Right-click the ZIP and choose **Extract All**. Pick a writable folder and keep both apps together.
+3. Double-click **WormsMapStudio.exe** to [make your first map](#make-your-first-map) or **WormsMapBuilder.exe** to [build a scene](#build-a-scene).
+
+You can generate and preview maps without the game. To play them, use the Steam version of **Worms Revolution**.
+
+### Run from source (optional)
+
+Install [Python 3.12 for Windows](https://www.python.org/downloads/windows/) with Tcl/Tk and the Python launcher.
 
 Download **Code → Download ZIP** and extract it to a writable folder, or clone this repo. Open PowerShell in the folder containing `requirements.txt`:
 
@@ -35,7 +47,7 @@ For Studio, run this instead of the last line:
 .\.venv\Scripts\python.exe wormsmap_gui.py
 ```
 
-Keep `blank.wul` beside the scripts. It's an empty four-layer template, not a sample level. This repository distributes source; [Windows build instructions](#development) are below.
+Keep `blank.wul` beside the scripts. It's an empty four-layer template, not a sample level. See [Development](#development) to build the executables yourself.
 
 ## Make your first map
 
