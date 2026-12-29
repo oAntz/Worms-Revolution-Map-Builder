@@ -1,5 +1,5 @@
 """
-WormsMap Studio — drag an image in, pick a style, get a playable Worms Revolution map.
+Worms Revolution Map Builder — Studio: drag an image in, pick a style, get a playable Worms Revolution map.
 
 Run it:  pythonw wormsmap_gui.py        (no console window)
    or:   python  wormsmap_gui.py
@@ -109,12 +109,12 @@ class App:
     # ---------- UI ----------
     def _build(self):
         r = self.root
-        r.title("WormsMap Studio")
+        r.title("Worms Revolution Map Builder — Studio")
         r.configure(bg=BG)
         r.geometry("980x620")
         r.minsize(900, 560)
 
-        head = tk.Label(r, text="WormsMap Studio", bg=BG, fg=TXT,
+        head = tk.Label(r, text="Worms Revolution Map Builder — Studio", bg=BG, fg=TXT,
                         font=("Segoe UI Semibold", 20))
         head.pack(anchor="w", padx=18, pady=(14, 0))
         tk.Label(r, text="Drop an image, pick a style, make a playable map.",

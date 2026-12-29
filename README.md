@@ -1,4 +1,4 @@
-# WormsMap Studio & Builder
+# Worms Revolution Map Builder
 
 **Turn a sketch, photo, or transparent PNG into terrain for Worms Revolution.** Generate a single map in Studio, or combine islands, tunnels, and scenery in Builder. Both apps write native `.wul` files for the game's custom map list.
 
@@ -6,7 +6,7 @@
 
 [Install](#install) · [Make your first map](#make-your-first-map) · [Map gallery](#map-gallery) · [Choose a style](#choose-a-style) · [Build a scene](#build-a-scene) · [Troubleshooting](#troubleshooting) · [Development](#development)
 
-![WormsMap Builder showing the prop library, a selected dog silhouette on the canvas, scale and depth controls, and the Bake button](docs/images/builder.png)
+![Worms Revolution Map Builder showing the prop library, a selected dog silhouette on the canvas, scale and depth controls, and the Bake button](docs/images/builder.png)
 
 **Inside Builder:** Pick a prop on the left, position it on the canvas, then set its scale and depth on the right. **Bake** writes the finished map.
 
@@ -168,8 +168,8 @@ Keep `dist\WormsMapBuilder.exe` and `dist\WormsMapStudio.exe` together in a writ
 
 ### Contributing
 
-[Open an issue](https://github.com/oAntz/WormsMap/issues) with your Windows and Python versions, style, settings, and steps to reproduce. Remove local paths from logs. For generator changes, include a small input you can share and describe how the preview changes.
+[Open an issue](https://github.com/oAntz/Worms-Revolution-Map-Builder/issues) with your Windows and Python versions, style, settings, and steps to reproduce. Remove local paths from logs. For generator changes, include a small input you can share and describe how the preview changes.
 
 ## License
 
-WormsMap is available under the [MIT License](LICENSE). This is an unofficial community tool, not affiliated with or endorsed by Team17. The license does not grant rights to the game or third-party artwork.
+Worms Revolution Map Builder is available under the [MIT License](LICENSE). This is an unofficial community tool, not affiliated with or endorsed by Team17. The license does not grant rights to the game or third-party artwork.

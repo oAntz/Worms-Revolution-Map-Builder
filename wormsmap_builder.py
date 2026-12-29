@@ -1,9 +1,9 @@
 """
-WormsMap Builder — a custom map canvas. Pull your saved creations from the Library, drop them
+Worms Revolution Map Builder — a custom map canvas. Pull your saved creations from the Library, drop them
 on the board, DRAG to move, SCALE to resize, and set DEPTH (0 = playable foreground .. 3 = deep
 background art). Bake it all into one playable .wul.
 
-Make props first in WormsMap Studio (the generator) with the "Save to Library" button, then
+Make props first in Studio (the generator) with the "Save to Library" button, then
 open this builder.  Run:  pythonw wormsmap_builder.py
 """
 import os, sys, subprocess, shutil
@@ -203,8 +203,8 @@ class Builder:
     # ---------- UI ----------
     def _build_ui(self):
         r = self.root
-        r.title("WormsMap Builder"); r.configure(bg=BG); r.geometry("1180x640"); r.minsize(1040, 600)
-        tk.Label(r, text="WormsMap Builder", bg=BG, fg=TXT, font=("Segoe UI Semibold", 18)).pack(anchor="w", padx=16, pady=(12, 0))
+        r.title("Worms Revolution Map Builder"); r.configure(bg=BG); r.geometry("1180x640"); r.minsize(1040, 600)
+        tk.Label(r, text="Worms Revolution Map Builder", bg=BG, fg=TXT, font=("Segoe UI Semibold", 18)).pack(anchor="w", padx=16, pady=(12, 0))
         tk.Label(r, text="Click a prop to drop it · drag to move · use Scale / Depth on the right · Bake when done.",
                  bg=BG, fg=SUB, font=("Segoe UI", 9)).pack(anchor="w", padx=16)
         body = tk.Frame(r, bg=BG); body.pack(fill="both", expand=True, padx=12, pady=10)

@@ -1,4 +1,4 @@
-"""Prop library for the WormsMap builder. A 'prop' is a saved creation: its 4 layer masks
+"""Prop library for the Worms Revolution Map Builder. A 'prop' is a saved creation: its 4 layer masks
 (L0 playable .. L3 deepest background), cropped to its bounding box, stored in /library as .npz.
 Props are placed, scaled and stacked on the builder canvas, then baked into a single .wul."""
 import os, sys, json
