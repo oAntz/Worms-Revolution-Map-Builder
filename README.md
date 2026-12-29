@@ -4,7 +4,11 @@
 
 **Windows** · **Python 3.12** · **7 generators** · **4 terrain layers** · [MIT license](LICENSE)
 
-[Install](#install) · [Make your first map](#make-your-first-map) · [Choose a style](#choose-a-style) · [Build a scene](#build-a-scene) · [Troubleshooting](#troubleshooting) · [Development](#development)
+[Install](#install) · [Make your first map](#make-your-first-map) · [Map gallery](#map-gallery) · [Choose a style](#choose-a-style) · [Build a scene](#build-a-scene) · [Troubleshooting](#troubleshooting) · [Development](#development)
+
+![WormsMap Builder showing the prop library, a selected dog silhouette on the canvas, scale and depth controls, and the Bake button](docs/images/builder.png)
+
+**Inside Builder:** Pick a prop on the left, position it on the canvas, then set its scale and depth on the right. **Bake** writes the finished map.
 
 | Start with | Best for | What you get |
 | --- | --- | --- |
@@ -43,6 +47,46 @@ Try this without any artwork:
 4. Open the custom map list in Worms Revolution. The `AAA_` prefix helps the map sort near the top.
 
 > **Before exporting:** Use a new name for each version. Generating, baking, or deploying with a name you've already used can replace the earlier `.wul`. Keep backups of maps you've edited in the game. Don't name a map `blank`.
+
+## Map gallery
+
+These screenshots show custom maps in Worms Revolution, from the game's map editor to a live match. The examples aren't bundled as editable props or levels.
+
+![Worms with team health markers on character-shaped terrain above lava](docs/images/lava-match.webp)
+
+**In play:** The character outlines form ledges above the lava. The lettering sits behind the action.
+
+### Mazes and optical patterns
+
+| Right-angle corridors | Nested rectangles |
+| :---: | :---: |
+| ![Rectangular maze with tight turns and branching corridors](docs/images/corridor-maze.webp) | ![Concentric walls forming a tunnel-like illusion](docs/images/nested-maze.webp) |
+| **Spiral** | **Silhouette** |
+| ![Curved bands of small platforms spiraling toward the center](docs/images/spiral.webp) | ![Round silhouette with a jagged opening and a long zigzag tail](docs/images/zigzag-tail.webp) |
+
+### Fine detail and relief
+
+| Patterned eye | Dragon scales |
+| :---: | :---: |
+| ![An eye surrounded by rings of diamonds and scales](docs/images/patterned-eye.webp) | ![Close-up of a dragon eye with raised ridges and recessed scales](docs/images/dragon-eye.webp) |
+| **Portrait** | **Anatomical detail** |
+| ![Mona Lisa rendered in stepped green terrain](docs/images/mona-lisa.webp) | ![Cross section of a brain with winding internal contours](docs/images/brain.webp) |
+
+![Coiled cobra with a raised head and individual scales visible along the body](docs/images/cobra.webp)
+
+**Coiled cobra:** The outline defines the body while smaller changes in depth bring out the scales.
+
+### Composing a scene
+
+| Three eyes | Repeated portraits |
+| :---: | :---: |
+| ![A square eye motif flanked by two dragon eyes](docs/images/three-eyes.webp) | ![Four copies of a portrait arranged side by side with different shading](docs/images/portraits.webp) |
+| **Two figures** | **Expanded scene** |
+| ![Two cartoon figures facing one another](docs/images/cartoon-pair.webp) | ![The same pair alongside a larger seated figure](docs/images/cartoon-scene.webp) |
+
+![Gold castle towers and flags in front of a much larger dark stone structure](docs/images/castle.webp)
+
+**Foreground and scenery:** The bright castle towers stand out against the darker structure behind them. [Build a scene](#build-a-scene) walks through separating playable terrain from scenery.
 
 ## Choose a style
 
